@@ -1,0 +1,59 @@
+.todo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+  }
+  
+  .todo:hover {
+    transform: translateY(-2px);
+  }
+  
+  .todo input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #ffaa5e; /* Оранжевый чекбокс */
+    cursor: pointer;
+  }
+  
+  .todo h3 {
+    flex: 1;
+    margin: 0;
+    color: #ae7f5d;
+    font-size: 18px;
+  }
+  
+  .todo.completed h3 {
+    text-decoration: line-through;
+    color: #a38b7a; /* Серо-бежевый для выполненных */
+  }
+  
+  .todo p {
+    margin: 0;
+    padding: 4px 8px;
+    background-color: #ffd7b5;
+    border-radius: 12px;
+    font-size: 18px;
+    color: #5a3e2a;
+  }
+  
+  .todo button {
+    padding: 6px 10px;
+    background-color: #ffd7b5;
+    border: none;
+    border-radius: 4px;
+    color: #5a3e2a;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .todo button:hover {
+    background-color: #ffaa5e;
+    color: white;
+  }
